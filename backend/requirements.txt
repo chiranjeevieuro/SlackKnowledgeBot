@@ -1,0 +1,27 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Document parsing
+pymupdf==1.25.1
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+requests==2.32.3
+lxml==5.3.0
+
+# AI / Embeddings
+sentence-transformers==3.3.1
+groq==0.13.0
+
+# Vector DB
+
+
+# Database
+aiosqlite==0.20.0
+
+# Utilities
+python-dotenv==1.0.1
+aiofiles==24.1.0
+langchain-text-splitters==0.3.3

@@ -1,0 +1,21 @@
+# Backend / Python
+backend/.venv/
+backend/venv/
+**/__pycache__/
+**/*.pyc
+backend/.env
+backend/chroma_db/
+backend/kb.sqlite
+backend/uploads/
+test_search.json
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
