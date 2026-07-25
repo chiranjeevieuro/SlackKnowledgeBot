@@ -37,58 +37,6 @@ export default function SettingsPage() {
       <div className="page-body">
         <div style={{ maxWidth: 600, display: 'flex', flexDirection: 'column', gap: 24 }}>
 
-          {/* Switch User */}
-          <div style={{
-            background: 'var(--bg-card)',
-            border: '1px solid var(--border-subtle)',
-            borderRadius: 'var(--radius-md)',
-            padding: 20,
-          }}>
-            <div style={{ fontSize: 14, fontWeight: 700, color: 'var(--text-primary)', marginBottom: 16 }}>
-              👤 Switch User (Demo)
-            </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              {users.map(u => (
-                <div
-                  key={u.id}
-                  onClick={() => switchUser(u.id)}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 12,
-                    padding: '10px 14px',
-                    borderRadius: 'var(--radius-sm)',
-                    cursor: 'pointer',
-                    border: `1px solid ${currentUser?.id === u.id ? 'var(--brand-purple)' : 'transparent'}`,
-                    background: currentUser?.id === u.id ? 'rgba(108,92,231,0.1)' : 'transparent',
-                    transition: 'all 0.15s',
-                  }}
-                >
-                  <div style={{
-                    width: 36, height: 36,
-                    borderRadius: '50%',
-                    background: 'var(--gradient-brand)',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontSize: 13, fontWeight: 700, color: 'white',
-                  }}>
-                    {u.name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase()}
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)' }}>{u.name}</div>
-                    <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>
-                      📍 {u.location} · {u.department}
-                    </div>
-                  </div>
-                  {currentUser?.id === u.id && (
-                    <div style={{ marginLeft: 'auto', fontSize: 11, color: 'var(--brand-purple-light)', fontWeight: 700 }}>
-                      ACTIVE
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          </div>
-
           {/* Edit Profile */}
           <div style={{
             background: 'var(--bg-card)',

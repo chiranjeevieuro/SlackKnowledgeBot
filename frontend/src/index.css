@@ -1,55 +1,55 @@
 /* ============================================================
    KnowledgeBot — Design System
-   Slack-inspired dark theme with premium aesthetics
+   Premium light theme with orange brand accents
    ============================================================ */
 
 :root {
   /* Brand Colors */
   --brand-purple: #FF7A00;
-  --brand-purple-light: #FFA04D;
-  --brand-purple-dark: #E06A00;
+  --brand-purple-light: #E06A00;
+  --brand-purple-dark: #cc5e00;
   --brand-green: #00B894;
   --brand-red: #E17055;
   --brand-yellow: #FDCB6E;
   --brand-blue: #0984E3;
 
-  /* Slack-inspired Dark Surfaces */
-  --bg-deepest: #1a1d21;
-  --bg-sidebar: #1a1d21;
-  --bg-main: #222529;
-  --bg-card: #2c2f33;
-  --bg-card-hover: #32363b;
-  --bg-input: #1a1d21;
-  --bg-message: #2c2f33;
-  --bg-message-hover: #32363b;
+  /* Light Surfaces */
+  --bg-deepest: #f0f2f5;
+  --bg-sidebar: #ffffff;
+  --bg-main: #f5f6fa;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8f9fc;
+  --bg-input: #ffffff;
+  --bg-message: #ffffff;
+  --bg-message-hover: #f8f9fc;
 
   /* Borders */
-  --border-subtle: rgba(255,255,255,0.06);
-  --border-medium: rgba(255,255,255,0.12);
-  --border-brand: rgba(255, 122, 0, 0.5);
+  --border-subtle: rgba(0,0,0,0.07);
+  --border-medium: rgba(0,0,0,0.13);
+  --border-brand: rgba(255, 122, 0, 0.4);
 
   /* Text */
-  --text-primary: #e8e8e8;
-  --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
-  --text-brand: #8B7FF0;
+  --text-primary: #1a1d21;
+  --text-secondary: #4b5563;
+  --text-muted: #9ca3af;
+  --text-brand: #E06A00;
 
   /* Status */
   --status-online: #2bac76;
-  --status-processing: #FDCB6E;
+  --status-processing: #d97706;
   --status-error: #E17055;
 
   /* Gradients */
   --gradient-brand: linear-gradient(135deg, #FF7A00 0%, #FFB373 100%);
   --gradient-green: linear-gradient(135deg, #00B894 0%, #00cec9 100%);
-  --gradient-card: linear-gradient(135deg, rgba(255, 122, 0, 0.1) 0%, rgba(255, 179, 115, 0.05) 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255, 122, 0, 0.06) 0%, rgba(255, 179, 115, 0.03) 100%);
 
   /* Shadows */
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
-  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
-  --shadow-brand: 0 0 20px rgba(255, 122, 0, 0.3);
-  --shadow-glow: 0 0 40px rgba(255, 122, 0, 0.15);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+  --shadow-brand: 0 0 20px rgba(255, 122, 0, 0.25);
+  --shadow-glow: 0 0 40px rgba(255, 122, 0, 0.12);
 
   /* Spacing */
   --sidebar-width: 260px;
@@ -99,8 +99,8 @@ body {
 /* ============================================================ Scrollbars ============================================================ */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25); }
 
 /* ============================================================ Layout ============================================================ */
 
@@ -190,7 +190,7 @@ body {
 }
 
 .sidebar-nav-item:hover {
-  background: rgba(255,255,255,0.06);
+  background: rgba(255, 122, 0, 0.07);
   color: var(--text-primary);
 }
 
@@ -363,7 +363,7 @@ body {
 }
 
 .chat-message:hover {
-  background: rgba(255,255,255,0.02);
+  background: rgba(0,0,0,0.02);
 }
 
 .message-avatar {
@@ -420,7 +420,7 @@ body {
 
 .message-text p { margin-bottom: 4px; }
 .message-text p:last-child { margin-bottom: 0; }
-.message-text strong { color: #fff; font-weight: 600; }
+.message-text strong { color: #111; font-weight: 600; }
 .message-text em { color: var(--text-secondary); }
 
 .message-sources {

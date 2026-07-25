@@ -37,9 +37,7 @@ function Message({ msg, onFeedback }) {
   const time = new Date(msg.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
 
   const handleCopy = () => {
-    // Strip the "📄 Source: ..." part before copying
-    const textToCopy = msg.content.replace(/\s*📄 Source:[\s\S]*$/, '').trim()
-    navigator.clipboard.writeText(textToCopy)
+    navigator.clipboard.writeText(msg.content.trim())
     toast.success('Copied to clipboard', {
       style: { background: 'var(--bg-card)', color: 'var(--text-primary)' }
     })
@@ -71,21 +69,10 @@ function Message({ msg, onFeedback }) {
         </div>
 
         <div className="message-text">
-          <ReactMarkdown>{msg.content}</ReactMarkdown>
+          <ReactMarkdown>{msg.content.replace(/,\s*Page\s+\d+/gi, '')}</ReactMarkdown>
         </div>
 
-        {/* Sources */}
-        {isBot && msg.sources && msg.sources.length > 0 && (
-          <div className="message-sources">
-            {msg.sources.map((s, i) => (
-              <div key={i} className="source-tag">
-                <div className="source-dot" />
-                {s.doc_name} · Page {s.page}
-                <span style={{ opacity: 0.5, marginLeft: 4 }}>({Math.round(s.similarity * 100)}% match)</span>
-              </div>
-            ))}
-          </div>
-        )}
+
 
         {/* Feedback & Quick Actions */}
         {isBot && msg.queryId && (
